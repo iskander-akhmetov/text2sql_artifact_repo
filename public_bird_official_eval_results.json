@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "rag_bm25_e5",
+    "source": "repair",
+    "sql_column": "final_sql",
+    "examples": 500,
+    "command": [
+      "C:\\ProgramData\\anaconda3\\python.exe",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_mini_dev_repo\\evaluation\\evaluation_ex.py",
+      "--db_root_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\bird\\minidev\\minidev\\MINIDEV\\dev_databases/",
+      "--predicted_sql_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\predict_rag_bm25_e5_repair_final_sql.json",
+      "--ground_truth_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\gold_rag_bm25_e5_repair_final_sql.sql",
+      "--num_cpus",
+      "4",
+      "--output_log_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\official_ex_rag_bm25_e5_repair_final_sql.txt",
+      "--diff_json_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\diff_rag_bm25_e5_repair_final_sql.jsonl",
+      "--meta_time_out",
+      "30.0",
+      "--sql_dialect",
+      "SQLite"
+    ],
+    "returncode": 0,
+    "stdout": "start calculate EX\n                     simple               moderate             challenging          total               \ncount                148                  250                  102                  500                 \n======================================    EX    =====================================\nEX                   66.89                48.00                41.18                52.20               \n===========================================================================================\nFinished EX evaluation for SQLite on Mini Dev set\n\n\n\n",
+    "stderr": "",
+    "raw_log": "start calculate EX\n                     simple               moderate             challenging          total               \ncount                148                  250                  102                  500                 \n======================================    EX   =====================================\nEX                   66.89                48.00                41.18                52.20               \n===========================================================================================\nFinished EX evaluation for mini dev set\n\nstart calculate EX\n                     simple               moderate             challenging          total               \ncount                148                  250                  102                  500                 \n======================================    EX   =====================================\nEX                   66.89                48.00                41.18                52.20               \n===========================================================================================\nFinished EX evaluation for mini dev set\n\n",
+    "counts": {
+      "simple": 148,
+      "moderate": 250,
+      "challenging": 102,
+      "total": 500
+    },
+    "ex_percent": {
+      "simple": 66.89,
+      "moderate": 48.0,
+      "challenging": 41.18,
+      "total": 52.2
+    }
+  },
+  {
+    "mode": "rag_bm25_e5",
+    "source": "generation",
+    "sql_column": "pred_sql",
+    "examples": 500,
+    "command": [
+      "C:\\ProgramData\\anaconda3\\python.exe",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_mini_dev_repo\\evaluation\\evaluation_ex.py",
+      "--db_root_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\bird\\minidev\\minidev\\MINIDEV\\dev_databases/",
+      "--predicted_sql_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\predict_rag_bm25_e5_generation_pred_sql.json",
+      "--ground_truth_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\gold_rag_bm25_e5_generation_pred_sql.sql",
+      "--num_cpus",
+      "4",
+      "--output_log_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\official_ex_rag_bm25_e5_generation_pred_sql.txt",
+      "--diff_json_path",
+      "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\bird_official_eval\\diff_rag_bm25_e5_generation_pred_sql.jsonl",
+      "--meta_time_out",
+      "30.0",
+      "--sql_dialect",
+      "SQLite"
+    ],
+    "returncode": 0,
+    "stdout": "start calculate EX\n                     simple               moderate             challenging          total               \ncount                148                  250                  102                  500                 \n======================================    EX    =====================================\nEX                   65.54                46.40                39.22                50.60               \n===========================================================================================\nFinished EX evaluation for SQLite on Mini Dev set\n\n\n\n",
+    "stderr": "",
+    "raw_log": "start calculate EX\n                     simple               moderate             challenging          total               \ncount                148                  250                  102                  500                 \n======================================    EX   =====================================\nEX                   65.54                46.40                39.22                50.60               \n===========================================================================================\nFinished EX evaluation for mini dev set\n\n",
+    "counts": {
+      "simple": 148,
+      "moderate": 250,
+      "challenging": 102,
+      "total": 500
+    },
+    "ex_percent": {
+      "simple": 65.54,
+      "moderate": 46.4,
+      "challenging": 39.22,
+      "total": 50.6
+    }
+  }
+]

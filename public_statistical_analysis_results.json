@@ -1,0 +1,105 @@
+{
+  "bootstrap_iterations": 10000,
+  "seed": 20260530,
+  "primary_mode": "rag_bm25_e5",
+  "bootstrap_95_ci": {
+    "bird": {
+      "exact_match": {
+        "n": 500,
+        "mean": 0.03,
+        "ci_low": 0.016,
+        "ci_high": 0.046
+      },
+      "valid_sql": {
+        "n": 500,
+        "mean": 0.974,
+        "ci_low": 0.96,
+        "ci_high": 0.986
+      },
+      "execution_accuracy": {
+        "n": 486,
+        "mean": 0.5041152263374485,
+        "ci_low": 0.4588477366255144,
+        "ci_high": 0.5473251028806584
+      }
+    },
+    "kaggledbqa": {
+      "exact_match": {
+        "n": 185,
+        "mean": 0.15135135135135136,
+        "ci_low": 0.10270270270270271,
+        "ci_high": 0.20540540540540542
+      },
+      "valid_sql": {
+        "n": 185,
+        "mean": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "execution_accuracy": {
+        "n": 0,
+        "mean": null,
+        "ci_low": null,
+        "ci_high": null
+      }
+    },
+    "pauq": {
+      "exact_match": {
+        "n": 1076,
+        "mean": 0.14405204460966542,
+        "ci_low": 0.12360594795539033,
+        "ci_high": 0.1654275092936803
+      },
+      "valid_sql": {
+        "n": 1076,
+        "mean": 0.9925650557620818,
+        "ci_low": 0.9869888475836431,
+        "ci_high": 0.9972118959107806
+      },
+      "execution_accuracy": {
+        "n": 1066,
+        "mean": 0.5046904315196998,
+        "ci_low": 0.47373358348968103,
+        "ci_high": 0.5356472795497186
+      }
+    },
+    "spider": {
+      "exact_match": {
+        "n": 1034,
+        "mean": 0.17891682785299806,
+        "ci_low": 0.15667311411992263,
+        "ci_high": 0.20212765957446807
+      },
+      "valid_sql": {
+        "n": 1034,
+        "mean": 0.988394584139265,
+        "ci_low": 0.9816247582205029,
+        "ci_high": 0.9941972920696325
+      },
+      "execution_accuracy": {
+        "n": 1024,
+        "mean": 0.7529296875,
+        "ci_low": 0.7265625,
+        "ci_high": 0.779296875
+      }
+    }
+  },
+  "bird_official_wilson_95_ci": {
+    "after_repair": {
+      "n": 500,
+      "mean": 0.522,
+      "ci_low": 0.47821548941356756,
+      "ci_high": 0.5654490396061242
+    },
+    "before_repair": {
+      "n": 500,
+      "mean": 0.506,
+      "ci_low": 0.4622986388334935,
+      "ci_high": 0.5496098690809679
+    }
+  },
+  "mcnemar": {
+    "full_primary_comparison": "not_available",
+    "reason": "The executable artifacts contain full-split BM25+E5 RAG but do not contain paired full-split Direct LLM/C1 predictions. McNemar is therefore not reported for the main claim."
+  }
+}

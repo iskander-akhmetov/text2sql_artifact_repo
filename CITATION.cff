@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated Text-to-SQL reliability paper."
+title: "Text-to-SQL Reliability Artifact for Public Benchmark Experiments"
+authors:
+  - family-names: "Anonymous"
+    given-names: "PVLDB Submission"
+date-released: 2026-07-07
+version: "0.1.0"
+repository-code: "https://github.com/REPLACE_WITH_ORG/REPLACE_WITH_REPO"
+keywords:
+  - text-to-sql
+  - schema retrieval
+  - validation
+  - repair
+  - BIRD
+  - Spider
+  - PAUQ
+license: "MIT"
+

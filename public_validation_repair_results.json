@@ -1,0 +1,182 @@
+{
+  "created_at": "2026-05-30 02:39:15",
+  "model": "openai/gpt-oss-120b",
+  "summary": {
+    "bird:full_schema": {
+      "dataset": "bird",
+      "mode": "full_schema",
+      "n": 50,
+      "repaired_n": 2,
+      "valid_before": 0.92,
+      "valid_after": 0.96,
+      "execution_before": 0.5957446808510638,
+      "execution_after": 0.6170212765957447,
+      "execution_n": 47
+    },
+    "bird:rag_bm25_e5": {
+      "dataset": "bird",
+      "mode": "rag_bm25_e5",
+      "n": 500,
+      "repaired_n": 28,
+      "valid_before": 0.93,
+      "valid_after": 0.974,
+      "execution_before": 0.4835390946502058,
+      "execution_after": 0.5041152263374485,
+      "execution_n": 486
+    },
+    "bird:rag_e5": {
+      "dataset": "bird",
+      "mode": "rag_e5",
+      "n": 50,
+      "repaired_n": 1,
+      "valid_before": 0.92,
+      "valid_after": 0.92,
+      "execution_before": 0.574468085106383,
+      "execution_after": 0.574468085106383,
+      "execution_n": 47
+    },
+    "bird:rag_tfidf": {
+      "dataset": "bird",
+      "mode": "rag_tfidf",
+      "n": 50,
+      "repaired_n": 5,
+      "valid_before": 0.84,
+      "valid_after": 0.92,
+      "execution_before": 0.5531914893617021,
+      "execution_after": 0.6170212765957447,
+      "execution_n": 47
+    },
+    "kaggledbqa:full_schema": {
+      "dataset": "kaggledbqa",
+      "mode": "full_schema",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 0.84,
+      "valid_after": 0.84,
+      "execution_before": null,
+      "execution_after": null,
+      "execution_n": 0
+    },
+    "kaggledbqa:rag_bm25_e5": {
+      "dataset": "kaggledbqa",
+      "mode": "rag_bm25_e5",
+      "n": 185,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": null,
+      "execution_after": null,
+      "execution_n": 0
+    },
+    "kaggledbqa:rag_e5": {
+      "dataset": "kaggledbqa",
+      "mode": "rag_e5",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": null,
+      "execution_after": null,
+      "execution_n": 0
+    },
+    "kaggledbqa:rag_tfidf": {
+      "dataset": "kaggledbqa",
+      "mode": "rag_tfidf",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 0.76,
+      "valid_after": 0.76,
+      "execution_before": null,
+      "execution_after": null,
+      "execution_n": 0
+    },
+    "pauq:full_schema": {
+      "dataset": "pauq",
+      "mode": "full_schema",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": 0.64,
+      "execution_after": 0.64,
+      "execution_n": 50
+    },
+    "pauq:rag_bm25_e5": {
+      "dataset": "pauq",
+      "mode": "rag_bm25_e5",
+      "n": 1076,
+      "repaired_n": 7,
+      "valid_before": 0.9869888475836431,
+      "valid_after": 0.9925650557620818,
+      "execution_before": 0.5046904315196998,
+      "execution_after": 0.5046904315196998,
+      "execution_n": 1066
+    },
+    "pauq:rag_e5": {
+      "dataset": "pauq",
+      "mode": "rag_e5",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": 0.6,
+      "execution_after": 0.6,
+      "execution_n": 50
+    },
+    "pauq:rag_tfidf": {
+      "dataset": "pauq",
+      "mode": "rag_tfidf",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": 0.62,
+      "execution_after": 0.62,
+      "execution_n": 50
+    },
+    "spider:full_schema": {
+      "dataset": "spider",
+      "mode": "full_schema",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": 0.84,
+      "execution_after": 0.84,
+      "execution_n": 50
+    },
+    "spider:rag_bm25_e5": {
+      "dataset": "spider",
+      "mode": "rag_bm25_e5",
+      "n": 1034,
+      "repaired_n": 8,
+      "valid_before": 0.9835589941972921,
+      "valid_after": 0.988394584139265,
+      "execution_before": 0.75,
+      "execution_after": 0.7529296875,
+      "execution_n": 1024
+    },
+    "spider:rag_e5": {
+      "dataset": "spider",
+      "mode": "rag_e5",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": 0.84,
+      "execution_after": 0.84,
+      "execution_n": 50
+    },
+    "spider:rag_tfidf": {
+      "dataset": "spider",
+      "mode": "rag_tfidf",
+      "n": 50,
+      "repaired_n": 0,
+      "valid_before": 1.0,
+      "valid_after": 1.0,
+      "execution_before": 0.84,
+      "execution_after": 0.84,
+      "execution_n": 50
+    }
+  }
+}

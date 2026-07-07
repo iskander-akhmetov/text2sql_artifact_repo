@@ -1,0 +1,126 @@
+{
+  "dataset": "pauq",
+  "mode": "rag_bm25_e5",
+  "total_examples": 1076,
+  "execution_examples": 1066,
+  "failed_examples": 528,
+  "execution_accuracy": 0.5046904315196998,
+  "category_counts": {
+    "wrong_table_or_column": 423,
+    "aggregation_group_order_error": 23,
+    "executable_semantic_mismatch": 71,
+    "value_or_language_mismatch": 10,
+    "invalid_sql": 1
+  },
+  "category_rates_over_failures": {
+    "wrong_table_or_column": 0.8011363636363636,
+    "aggregation_group_order_error": 0.043560606060606064,
+    "executable_semantic_mismatch": 0.13446969696969696,
+    "value_or_language_mismatch": 0.01893939393939394,
+    "invalid_sql": 0.001893939393939394
+  },
+  "category_rates_over_all": {
+    "wrong_table_or_column": 0.3968105065666041,
+    "aggregation_group_order_error": 0.021575984990619138,
+    "executable_semantic_mismatch": 0.06660412757973734,
+    "value_or_language_mismatch": 0.009380863039399626,
+    "invalid_sql": 0.0009380863039399625
+  },
+  "top_database_category_counts": {
+    "battle_death": {
+      "wrong_table_or_column": 18,
+      "executable_semantic_mismatch": 2,
+      "aggregation_group_order_error": 2
+    },
+    "car_1": {
+      "wrong_table_or_column": 50,
+      "executable_semantic_mismatch": 6,
+      "aggregation_group_order_error": 1
+    },
+    "concert_singer": {
+      "wrong_table_or_column": 16,
+      "aggregation_group_order_error": 2,
+      "executable_semantic_mismatch": 1
+    },
+    "course_teach": {
+      "executable_semantic_mismatch": 1,
+      "wrong_table_or_column": 5,
+      "aggregation_group_order_error": 1
+    },
+    "cre_Doc_Template_Mgt": {
+      "wrong_table_or_column": 26,
+      "executable_semantic_mismatch": 9,
+      "value_or_language_mismatch": 2
+    },
+    "dog_kennels": {
+      "wrong_table_or_column": 27,
+      "executable_semantic_mismatch": 3,
+      "value_or_language_mismatch": 1
+    },
+    "employee_hire_evaluation": {
+      "executable_semantic_mismatch": 4,
+      "wrong_table_or_column": 4
+    },
+    "flight_2": {
+      "wrong_table_or_column": 53,
+      "value_or_language_mismatch": 2,
+      "executable_semantic_mismatch": 1
+    },
+    "museum_visit": {
+      "wrong_table_or_column": 4
+    },
+    "network_1": {
+      "executable_semantic_mismatch": 5,
+      "wrong_table_or_column": 17,
+      "aggregation_group_order_error": 1
+    },
+    "orchestra": {
+      "wrong_table_or_column": 3,
+      "executable_semantic_mismatch": 4,
+      "aggregation_group_order_error": 1,
+      "value_or_language_mismatch": 1
+    },
+    "pets_1": {
+      "executable_semantic_mismatch": 6,
+      "wrong_table_or_column": 17
+    },
+    "poker_player": {
+      "executable_semantic_mismatch": 1,
+      "wrong_table_or_column": 2
+    },
+    "real_estate_properties": {
+      "wrong_table_or_column": 2
+    },
+    "singer": {
+      "wrong_table_or_column": 3,
+      "executable_semantic_mismatch": 4
+    },
+    "student_transcripts_tracking": {
+      "aggregation_group_order_error": 3,
+      "wrong_table_or_column": 42,
+      "value_or_language_mismatch": 2,
+      "executable_semantic_mismatch": 5
+    },
+    "tvshow": {
+      "wrong_table_or_column": 38,
+      "executable_semantic_mismatch": 6,
+      "aggregation_group_order_error": 1
+    },
+    "voter_1": {
+      "executable_semantic_mismatch": 1,
+      "wrong_table_or_column": 6
+    },
+    "world_1": {
+      "wrong_table_or_column": 78,
+      "executable_semantic_mismatch": 7,
+      "aggregation_group_order_error": 6
+    },
+    "wta_1": {
+      "wrong_table_or_column": 12,
+      "executable_semantic_mismatch": 5,
+      "value_or_language_mismatch": 2,
+      "aggregation_group_order_error": 5,
+      "invalid_sql": 1
+    }
+  }
+}

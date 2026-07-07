@@ -1,0 +1,270 @@
+{
+  "datasets": {
+    "spider": {
+      "status": "ready_with_databases",
+      "files": {
+        "dev": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\spider\\dev.json",
+          "status": "exists",
+          "bytes": 3629512
+        },
+        "tables": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\spider\\tables.json",
+          "status": "exists",
+          "bytes": 810971
+        },
+        "official_zip": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\spider\\spider_official.zip",
+          "status": "exists",
+          "bytes": 205800266
+        },
+        "official_extract": {
+          "status": "exists",
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\spider\\official"
+        }
+      },
+      "examples_dev": 1034,
+      "schemas": 166,
+      "sqlite_files": 744
+    },
+    "pauq": {
+      "status": "ready_with_databases",
+      "files": {
+        "train": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\pauq\\pauq_train.json",
+          "status": "exists",
+          "bytes": 22263045
+        },
+        "dev": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\pauq\\pauq_dev.json",
+          "status": "exists",
+          "bytes": 2528509
+        },
+        "database_zip": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\pauq\\pauq_databases.zip",
+          "status": "exists",
+          "bytes": 325443220
+        },
+        "database_extract": {
+          "status": "exists",
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\pauq\\databases"
+        }
+      },
+      "examples_train": 8800,
+      "examples_dev": 1076,
+      "sqlite_files": 166
+    },
+    "kaggledbqa": {
+      "status": "ready_metadata",
+      "files": {
+        "tables": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\KaggleDBQA_tables.json",
+          "status": "exists",
+          "bytes": 97064
+        },
+        "datasets_md": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\DATASETS.md",
+          "status": "exists",
+          "bytes": 1971
+        },
+        "examples": {
+          "GeoNuclearData.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\GeoNuclearData.json",
+            "status": "exists",
+            "bytes": 72249
+          },
+          "GeoNuclearData_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\GeoNuclearData_fewshot.json",
+            "status": "exists",
+            "bytes": 21134
+          },
+          "GeoNuclearData_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\GeoNuclearData_test.json",
+            "status": "exists",
+            "bytes": 51117
+          },
+          "GreaterManchesterCrime.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\GreaterManchesterCrime.json",
+            "status": "exists",
+            "bytes": 63041
+          },
+          "GreaterManchesterCrime_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\GreaterManchesterCrime_fewshot.json",
+            "status": "exists",
+            "bytes": 21255
+          },
+          "GreaterManchesterCrime_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\GreaterManchesterCrime_test.json",
+            "status": "exists",
+            "bytes": 41788
+          },
+          "Pesticide.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\Pesticide.json",
+            "status": "exists",
+            "bytes": 113485
+          },
+          "Pesticide_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\Pesticide_fewshot.json",
+            "status": "exists",
+            "bytes": 36329
+          },
+          "Pesticide_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\Pesticide_test.json",
+            "status": "exists",
+            "bytes": 77158
+          },
+          "StudentMathScore.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\StudentMathScore.json",
+            "status": "exists",
+            "bytes": 88743
+          },
+          "StudentMathScore_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\StudentMathScore_fewshot.json",
+            "status": "exists",
+            "bytes": 20882
+          },
+          "StudentMathScore_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\StudentMathScore_test.json",
+            "status": "exists",
+            "bytes": 67863
+          },
+          "TheHistoryofBaseball.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\TheHistoryofBaseball.json",
+            "status": "exists",
+            "bytes": 111522
+          },
+          "TheHistoryofBaseball_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\TheHistoryofBaseball_fewshot.json",
+            "status": "exists",
+            "bytes": 32221
+          },
+          "TheHistoryofBaseball_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\TheHistoryofBaseball_test.json",
+            "status": "exists",
+            "bytes": 79303
+          },
+          "USWildFires.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\USWildFires.json",
+            "status": "exists",
+            "bytes": 86157
+          },
+          "USWildFires_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\USWildFires_fewshot.json",
+            "status": "exists",
+            "bytes": 27316
+          },
+          "USWildFires_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\USWildFires_test.json",
+            "status": "exists",
+            "bytes": 58843
+          },
+          "WhatCDHipHop.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\WhatCDHipHop.json",
+            "status": "exists",
+            "bytes": 105632
+          },
+          "WhatCDHipHop_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\WhatCDHipHop_fewshot.json",
+            "status": "exists",
+            "bytes": 31646
+          },
+          "WhatCDHipHop_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\WhatCDHipHop_test.json",
+            "status": "exists",
+            "bytes": 73988
+          },
+          "WorldSoccerDataBase.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\WorldSoccerDataBase.json",
+            "status": "exists",
+            "bytes": 44590
+          },
+          "WorldSoccerDataBase_fewshot.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\WorldSoccerDataBase_fewshot.json",
+            "status": "exists",
+            "bytes": 16553
+          },
+          "WorldSoccerDataBase_test.json": {
+            "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\kaggledbqa\\examples\\WorldSoccerDataBase_test.json",
+            "status": "exists",
+            "bytes": 28039
+          }
+        }
+      },
+      "example_file_counts": {
+        "GeoNuclearData.json": 32,
+        "GeoNuclearData_fewshot.json": 10,
+        "GeoNuclearData_test.json": 22,
+        "GreaterManchesterCrime.json": 27,
+        "GreaterManchesterCrime_fewshot.json": 9,
+        "GreaterManchesterCrime_test.json": 18,
+        "Pesticide.json": 50,
+        "Pesticide_fewshot.json": 16,
+        "Pesticide_test.json": 34,
+        "StudentMathScore.json": 28,
+        "StudentMathScore_fewshot.json": 9,
+        "StudentMathScore_test.json": 19,
+        "TheHistoryofBaseball.json": 39,
+        "TheHistoryofBaseball_fewshot.json": 12,
+        "TheHistoryofBaseball_test.json": 27,
+        "USWildFires.json": 37,
+        "USWildFires_fewshot.json": 12,
+        "USWildFires_test.json": 25,
+        "WhatCDHipHop.json": 41,
+        "WhatCDHipHop_fewshot.json": 13,
+        "WhatCDHipHop_test.json": 28,
+        "WorldSoccerDataBase.json": 18,
+        "WorldSoccerDataBase_fewshot.json": 6,
+        "WorldSoccerDataBase_test.json": 12
+      },
+      "examples_total": 544,
+      "note": "Repository contains examples and schema/documentation metadata. Raw DB contents are referenced via Kaggle links in DATASETS.md and may require Kaggle access."
+    },
+    "bird": {
+      "status": "ready_minidev",
+      "files": {
+        "minidev_zip": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\bird\\minidev.zip",
+          "status": "exists",
+          "bytes": 800943648
+        },
+        "minidev_extract": {
+          "status": "exists",
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\bird\\minidev"
+        }
+      },
+      "source": "https://bird-bench.oss-cn-beijing.aliyuncs.com/minidev.zip",
+      "hf_dataset": "https://huggingface.co/datasets/birdsql/bird_mini_dev",
+      "examples": 500,
+      "schemas": 11,
+      "sqlite_files": 11,
+      "note": "BIRD Mini-Dev includes SQLite, PostgreSQL, and MySQL question files; the SQLite file is counted for local execution."
+    },
+    "spider2_lite": {
+      "status": "ready_metadata",
+      "files": {
+        "spider2_lite_jsonl": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\spider2_lite\\spider2-lite.jsonl",
+          "status": "exists",
+          "bytes": 81625
+        },
+        "readme": {
+          "path": "C:\\Users\\Dell\\Downloads\\MB\\DPPIR\\Credit_Register\\credit_register\\docs\\Article\\public_data\\spider2_lite\\README.md",
+          "status": "exists",
+          "bytes": 4469
+        },
+        "github_listing": {
+          "status": "downloaded",
+          "items": [
+            "README.md",
+            "baselines",
+            "evaluation_suite",
+            "resource",
+            "spider2-lite.jsonl"
+          ]
+        }
+      },
+      "examples": 260,
+      "note": "Full execution may require external BigQuery/Snowflake/SQLite resources described by Spider 2.0."
+    }
+  }
+}

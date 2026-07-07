@@ -1,0 +1,19 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded third-party datasets and generated caches are reproducible but large.
+public_data/**
+!public_data/
+!public_data/dataset_manifest.json
+public_embedding_cache.json
+
+# Local evaluator checkouts and temporary outputs.
+bird_mini_dev_repo/
+kaggledbqa_repo/
+tmp/
+logs/
+*.log
+
